@@ -1,0 +1,289 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+nav{
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+ nav a{
+    text-decoration: none;
+    text-align: center;
+    color:rgb(255, 255, 250);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: color 1s;
+    
+}
+nav a:hover{
+    color: rgb(6, 57, 99);
+}
+header{
+    background-color: rgb(17, 108, 211);
+    border: none;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+.tabe {
+    background: #f4f4f4;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    width: 400px;
+    text-align: center;
+    border-radius: 20px;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    transition: 0.5s;
+}
+
+.tabe:hover{
+    transform: translateY(-20px);
+
+}
+.tabe h1{
+    color: rgb(50, 127, 243);
+    font-family: 'Pacifico', cursive;
+    font-size: 32px;
+}
+.tabe p {
+    
+    color: rgb(132, 132, 164);
+    font-size: 14px;      
+    margin: 10px 0;       
+    font-weight: normal;  
+
+}
+.newt{
+    background: #f4f4f4;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    width: 400px;
+    border-radius: 15px;
+    position: absolute;
+    top: 300px;
+    right: 20px;
+    transition: 0.5s;
+}
+.newt:hover {
+    transform: translateY(-20px);
+}
+.newt h1{
+    color:rgb(50, 127, 243);
+ 
+    font-family: 'Pacifico', cursive;
+    font-size: 32px;
+   
+
+}
+.newt p{
+    color: rgb(132, 132, 164);
+    font-size: 14px;      
+    margin: 10px 0;       
+    font-weight: normal; 
+}
+.last{
+    background: #f4f4f4;
+    margin: 50px auto;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    border-radius: 15px;
+    position: absolute;
+    top: 570px;
+    right: 20px;
+    transition: 0.5s;
+}
+.last:hover {
+    transform: translateY(-20px);
+}
+.last h1 {
+    color:rgb(50, 127, 243);
+    font-family: 'palabolic', cursive;
+}
+.last p{
+     color: rgb(132, 132, 164);
+    font-size: 14px;      
+    margin: 10px 0;       
+    font-weight: normal; 
+}
+.card{
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    transition: 0.5s;
+    }
+    .profile{
+        width: 80px;
+        height: 80px;
+        border-radius:50%;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+    .card:hover {
+        transform: translateY(-20px);
+    }
+    .name{
+        color: rgb(134, 196, 204);
+        font-weight: bold;
+         margin-bottom: 5px;
+  
+    }
+    .message {
+  color: #444;
+  font-size: 14px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.big-card {
+    width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0 ,0 , 0, 0.2 );
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+.mmm{
+    width: 100px;
+    height: 100px;
+    border-radius: 30%;
+    object-fit: cover;
+    margin-top: 5px;
+}
+.big-card h1{
+    color: rgb(134, 196, 204);
+    font-weight: bold;
+    font-size: 32px;
+    font-family: 'Pacifico', cursive;
+
+}
+.big-card p{
+    color: #444;
+    font-size: 14px;
+}
+.recomand{
+    display: flex;
+    justify-content: right;
+
+}
+.recomand {
+    display: flex;
+    position: absolute;
+    top: -590px;
+    left: -14%;
+    position: relative;
+}
+.shous{
+    width: 120px;
+    height: 120px;
+    box-shadow: inset 0 5px 15px rgba(0 ,0 , 0, 0.5 );
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 5px;
+    position: absolute;
+    bottom: -250%;
+    left: 60%;    
+    transition: 0.3s;
+}
+.shous:hover{
+    transform: translateY(-20px);
+}
+.balls{
+    width: 120px;
+    height: 120px;
+    box-shadow: inset 0 5px 15px rgba(0 ,0 , 0, 0.5 );
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 5px;
+    position: absolute;
+    bottom: -650%;
+    left: 65%;
+    transition: 0.3s;
+}
+.balls:hover{
+    transform: translateY(20px);
+}
+.jersey{
+    width: 120px;
+    height: 120px;
+    box-shadow: 0 5px 15px rgba(0 ,0 , 0, 0.5 );
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    bottom: -430px;
+    left: 90%;
+    transition: 0.3s;
+}
+.jersey:hover{
+    transform: translateY(20px);
+}
+.soccer{
+    width: 120px;
+    height: 120px;
+    box-shadow: 0 5px 15px rgba(0 ,0 , 0, 0.5 );
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    bottom: -200px;
+    left: 90%;
+    transition: 0.32s;
+    }
+    .soccer:hover{
+        transform: translatey(-20px);
+    }
+    .container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .log{
+        display: flex;
+        width: 400px;
+        height:200px;
+        align-content: center;
+        align-items: center;
+        border: 1px solid #ddd ;
+        padding: 20px;
+        margin: 0px;
+        box-shadow: 0 5px 15px rgba(0 ,0 , 0, 0.2 );
+        border-radius: 15px;
+    }
+    .log img{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 20px;
+    }
+    .username-input, .password-input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ddd;
+        border-radius: 14px;
+    }
